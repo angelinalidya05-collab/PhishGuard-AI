@@ -1,0 +1,5 @@
+Metric,Score
+Accuracy,90.0%
+Precision,100.0%
+Recall,80.0%
+F1-score,88.9%
